@@ -19,8 +19,21 @@ Small data, so the win is strong regularisation, 5-fold ensembling and honest CV
 
 ## Results (held-out test split)
 <!-- RESULTS -->
-_not run yet_
+| run | model | test metrics |
+|---|---|---|
+| baseline | resnet50.a1_in1k | auc=0.9279, accuracy=0.7778, macro_f1=0.7376, balanced_accuracy=0.7071 |
+| **ours** | convnext_small.fb_in22k_ft_in1k | auc=0.9895, accuracy=0.9060, macro_f1=0.8923, balanced_accuracy=0.9157 |
+
+![confusion.png](results/06_breast_ultrasound/confusion.png)
+![roc.png](results/06_breast_ultrasound/roc.png)
+![curves.png](results/06_breast_ultrasound/curves.png)
+![gradcam.png](results/06_breast_ultrasound/gradcam.png)
 <!-- /RESULTS -->
+
+<!-- NOTES -->
+### Notes on these results
+Test set: only 117 images (one image is about 0.85 percentage points). **The comparison is not like-for-like:** the baseline is one ResNet50 trained for 10 epochs on one fold, while ours is a 5-fold ConvNeXt ensemble trained for up to 40 epochs with early stopping. The gain (77.8% to 90.6%) therefore mixes model, schedule and ensembling effects.
+<!-- /NOTES -->
 
 ## Reproduce
 1. Click the Colab badge, choose a GPU runtime, run all cells (about 20-60 min depending on the project).

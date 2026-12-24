@@ -1,0 +1,129 @@
+{
+  "history": [
+    [
+      {
+        "epoch": 1,
+        "train_loss": 1.0592226789278143,
+        "val_score": 0.23913043478260868
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.9186103116063511,
+        "val_score": 0.23913043478260868
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.8021728659377378,
+        "val_score": 0.38284600389863543
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.720766255960745,
+        "val_score": 0.47861801515952757
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.628097250181086,
+        "val_score": 0.578879295576798
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.5491503336850334,
+        "val_score": 0.6210045662100456
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.4747975915670395,
+        "val_score": 0.6432058137940491
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.4466522217673414,
+        "val_score": 0.6871338524286243
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.45044030687388253,
+        "val_score": 0.6871338524286243
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.44238433680113626,
+        "val_score": 0.6871338524286243
+      }
+    ]
+  ],
+  "name": "06_breast_ultrasound_baseline",
+  "task": "classification",
+  "classes": [
+    "benign",
+    "malignant",
+    "normal"
+  ],
+  "model": "resnet50.a1_in1k",
+  "img_size": 320,
+  "folds": 1,
+  "val_best": [
+    0.6871338524286243
+  ],
+  "n_train_val": 663,
+  "n_test": 117,
+  "test": {
+    "accuracy": 0.7777777777777778,
+    "balanced_accuracy": 0.7071195829260345,
+    "macro_f1": 0.7376346742626826,
+    "kappa": 0.5980975029726516,
+    "n": 117,
+    "auc": 0.9278651140846602,
+    "confusion_matrix": [
+      [
+        59,
+        6,
+        1
+      ],
+      [
+        10,
+        21,
+        0
+      ],
+      [
+        6,
+        3,
+        11
+      ]
+    ],
+    "report": {
+      "benign": {
+        "precision": 0.7866666666666666,
+        "recall": 0.8939393939393939,
+        "f1-score": 0.8368794326241135,
+        "support": 66.0
+      },
+      "malignant": {
+        "precision": 0.7,
+        "recall": 0.6774193548387096,
+        "f1-score": 0.6885245901639344,
+        "support": 31.0
+      },
+      "normal": {
+        "precision": 0.9166666666666666,
+        "recall": 0.55,
+        "f1-score": 0.6875,
+        "support": 20.0
+      },
+      "accuracy": 0.7777777777777778,
+      "macro avg": {
+        "precision": 0.8011111111111111,
+        "recall": 0.7071195829260345,
+        "f1-score": 0.7376346742626826,
+        "support": 117.0
+      },
+      "weighted avg": {
+        "precision": 0.7859259259259258,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.7720367935749869,
+        "support": 117.0
+      }
+    }
+  }
+}
