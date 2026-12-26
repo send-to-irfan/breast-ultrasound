@@ -1,6 +1,6 @@
 # Breast Ultrasound Lesion Classification
 
-[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/maia-breast-ultrasound/blob/main/notebooks/train_colab.ipynb)
+[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/breast-ultrasound/blob/main/notebooks/train_colab.ipynb)
 
 **Modality:** Ultrasound
 **Dataset:** [aryashah2k/breast-ultrasound-images-dataset](https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset)
